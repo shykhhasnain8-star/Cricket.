@@ -1,0 +1,31 @@
+
+name: Build Gully Cricket APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build APK
+        uses: atharvavichare/android-pwa-builder@v1
+        with:
+          source_dir: .
+          app_name: "Gully Cricket Mashina's"
+          package_name: "com.hasnain.gullycricket"
+          icon_path: "gully_cricket_icon.png"
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Gully-Cricket-APK
+          path: "**/*.apk"
+          
