@@ -1,0 +1,11 @@
+{
+  "id": "./",
+  "name": "Gully Cricket Mashina's",
+  "short_name": "Gully Cricket",
+  "description": "Your match. Your rules.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff"
+}
